@@ -1,0 +1,79 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Create Your Account</title>
+</head>
+<body>
+
+    <h1>Join Our Community</h1>
+
+    <form method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Basic Information</legend>
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname"
+                   required aria-required="true"><br><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email"
+                   required aria-required="true"><br><br>
+
+            <label for="pass">Create Password:</label>
+            <input type="password" id="pass" name="password"
+                   minlength="6" required aria-required="true"><br><br>
+
+            <label for="repass">Re-enter Password:</label>
+            <input type="password" id="repass" name="confirm_password"
+                   minlength="6" required aria-required="true"><br><br>
+
+            <label for="birth">Birth Date:</label>
+            <input type="date" id="birth" name="dob"
+                   required aria-required="true"><br><br>
+
+            <p>Choose Gender:</p>
+            <input type="radio" id="m" name="gender" value="Male" required>
+            <label for="m">Male</label>
+
+            <input type="radio" id="f" name="gender" value="Female">
+            <label for="f">Female</label><br><br>
+
+            <label for="nation">Select Country:</label>
+            <select id="nation" name="country" required>
+                <option value="">Choose your country</option>
+                <option value="India">India</option>
+                <option value="Canada">Canada</option>
+                <option value="Australia">Australia</option>
+            </select><br><br>
+
+            <label for="profile">Upload Your Photo:</label>
+            <input type="file" id="profile" name="profile"
+                   accept="image/*"><br><br>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Technical Skills</legend>
+
+            <input type="checkbox" id="web" name="skills" value="HTML">
+            <label for="web">HTML</label>
+
+            <input type="checkbox" id="design" name="skills" value="CSS">
+            <label for="design">CSS</label>
+
+            <input type="checkbox" id="program" name="skills" value="JavaScript">
+            <label for="program">JavaScript</label>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Create Account">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
